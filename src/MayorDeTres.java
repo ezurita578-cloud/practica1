@@ -24,6 +24,8 @@ public class MayorDeTres {
         }
 
         System.out.println("El número mayor es: " + mayor);
+        int cuadrado = mayor * mayor;
+        System.out.println("el cuadrado del mayor es"+cuadrado);
 
         sc.close();
     }
